@@ -1,1 +1,1 @@
-Controls.read()
+[[Controls.read()]]
