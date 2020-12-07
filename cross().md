@@ -1,0 +1,24 @@
+**cross()**
+
+This entity belongs to the controller button **X**
+
+**Syntax**
+<code>
+`local GetInput = Controls.read()`
+
+`GetInput:cross()`
+</code>
+
+***
+
+
+**Example**
+<code lang="lua">
+`local GetInput = Controls.read();`
+
+`if (GetInput:cross()) print("User pressed X");`
+</code>
+
+***
+
+[[Controls.read()]] and [[cross()]] were used in in this example. More info about them in later corresponding pages.
