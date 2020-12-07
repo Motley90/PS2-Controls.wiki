@@ -16,11 +16,10 @@ This entity belongs to the controller button **X**
 
 
 **Example**
-<code lang="lua">
-`local GetInput = Controls.read();`
 
-`if (GetInput:cross()) print("User pressed X");`
-</code>
+<code lang="lua">local GetInput = Controls.read();</code>
+
+<code lang="lua">if (GetInput:cross()) print("User pressed X");</code>
 
 ***
 
