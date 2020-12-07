@@ -19,4 +19,4 @@ This entity belongs to the controller button **Circle**
 
 ***
 
-[[Controls.read()]] and [[circle()]] were used in in this example. More info about them in later corresponding pages.
+[[Controls.read()]] and [[circle()]] were used in in this example. More info about them in corresponding pages.
