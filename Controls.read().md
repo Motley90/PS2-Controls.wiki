@@ -19,4 +19,4 @@ local GetInput = Controls.read()
 
 ***
 
-[[GetInput]] and [[cross()]] were used in in this example. More info about them in later corresponding pages.
+[[Controls.read()]] and [[cross()]] were used in in this example. More info about them in later corresponding pages.
