@@ -4,10 +4,12 @@ This entity belongs to the controller button **X**
 
 **Syntax**
 
-<code>
-`local GetInput = Controls.read()`
+<code>local GetInput = Controls.read()</code>
 
-`GetInput:cross()`</code>
+<code>GetInput:cross()</code>
+
+
+
 
 
 ***
