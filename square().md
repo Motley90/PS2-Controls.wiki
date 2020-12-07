@@ -3,22 +3,20 @@
 This entity belongs to the controller button **square**
 
 **Syntax**
-<code>
-`local GetInput = Controls.read()`
 
-`GetInput:square()`
-</code>
+<code>local GetInput = Controls.read()</code>
+
+<code>GetInput:square()</code>
 
 ***
 
 
 **Example**
-<code lang="lua">
-`local GetInput = Controls.read();`
 
-`if (GetInput:square()) print("User pressed square");`
-</code>
+<code lang="lua">local GetInput = Controls.read();</code>
+
+<code lang="lua">if (GetInput:square()) print("User pressed square");</code>
 
 ***
 
-[[Controls.read()]] and [[square()]] were used in in this example. More info about them in later corresponding pages.
+[[Controls.read()]] and [[square()]] were used in in this example. More info about them in corresponding pages.
