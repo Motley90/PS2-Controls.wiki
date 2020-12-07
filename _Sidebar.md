@@ -1,1 +1,1 @@
-t
+Controls.read()
